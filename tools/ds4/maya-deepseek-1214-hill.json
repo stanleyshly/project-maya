@@ -1,0 +1,62 @@
+{
+ "args": [
+  "--pack",
+  "/dev/shm/maya-ds4-1214-q8-1687436/models/DeepSeek-V4.1-Flash-1214-GGUF/UD-Q8_K_XL/maya-ds4",
+  "--max-context",
+  "524288",
+  "--tp",
+  "2",
+  "--parallel",
+  "1",
+  "--mmap-experts",
+  "off",
+  "--dspark",
+  "on",
+  "--expert-profile",
+  "/dev/shm/maya-ds4-1214-q8-1687436/models/DeepSeek-V4.1-Flash-1214-GGUF/UD-Q8_K_XL/maya-ds4/expert-profile.bin",
+  "--prefill-chunk",
+  "12288"
+ ],
+ "gpu": [
+  0,
+  1
+ ],
+ "env": {
+  "DS4_RAM_MARGIN_GB": "32",
+  "DS4_FLOW_COPY_DMA": "1",
+  "DS4_AR_F16": "0",
+  "MAYA_DS4_COPY_SWAP": "1",
+  "MAYA_DS4_LANE_PARITY": "0",
+  "MAYA_DS4_AR2": "1",
+  "MAYA_DS4_AR2_DECODE": "1",
+  "MAYA_DS4_AR_POST": "1",
+  "MAYA_DS4_SLOT_KEEP": "1",
+  "MAYA_DS4_KEEP_THINKING": "1",
+  "MAYA_DS4_SLOT_CAP": "8",
+  "MAYA_DS4_SLOT_GB": "16",
+  "MAYA_DS4_SLOT_RAM_GB": "16",
+  "MAYA_DS4_SLOT_DIR": "/dev/shm/maya-ds4-1214-q8-1687436/models/DeepSeek-V4.1-Flash-1214-GGUF/UD-Q8_K_XL/maya-ds4/slots",
+  "MAYA_DS4_TP_GGUF_UNEVEN": "1",
+  "DS4_FLOW_TP": "1",
+  "MAYA_DS4_YOCO_TP": "1",
+  "MAYA_DS4_BF16_TC": "1",
+  "DS4_KV_ONE": "1",
+  "DS4_FIN_FOLD": "1",
+  "MAYA_DS4_BF16_ROWS": "2"
+ },
+ "model_name": "deepseek-v4.1-flash-1214",
+ "sampling": {
+  "temperature": 1.0,
+  "top_p": 1.0
+ },
+ "reasoning_effort": "high",
+ "exe": "/scratch/ss3679/project-maya/build/maya-ds4",
+ "cwd": "/scratch/ss3679/project-maya",
+ "lib_dirs": [
+  "/usr/local/cuda-12.6/lib64",
+  "/usr/local/cuda-12.6/targets/x86_64-linux/lib"
+ ],
+ "tokenizer": "/dev/shm/maya-ds4-1214-q8-1687436/models/DeepSeek-V4.1-Flash-1214-GGUF/UD-Q8_K_XL/maya-ds4/tokenizer",
+ "port": 8080,
+ "log": "/scratch/ss3679/project-maya/maya-deepseek-1214-optimized.log"
+}
